@@ -21,7 +21,7 @@
 
 > [!IMPORTANT]
 > **🚧 Status: Dalam Tahap Pengembangan (`v1.7.0` — Coming Soon)**  
-> **AirWave Studio** saat ini masih dalam **tahap proses rebranding, perombakan tampilan (tema biru baru), dan penambahan fitur** termasuk **Double Streaming / Multistream (TikTok + YouTube)**.  
+> **AirWave Studio** saat ini masih dalam **tahap pengerjaan intensif: desain antarmuka (tema biru baru), pembaruan arsitektur, dan penambahan fitur** termasuk **Double Streaming / Multistream (TikTok + YouTube)**.  
 > Paket installer & portable perdana di repo ini akan segera diunggah di halaman **[Releases](https://github.com/wans-studio/AirWave-Studio/releases)** setelah seluruh pengujian selesai.
 
 > [!CAUTION]
@@ -33,7 +33,7 @@
 
 **AirWave Studio — by JiwanDev** adalah aplikasi desktop Windows 10/11 (x64) ringan untuk **live streaming** dan **rekaman lokal (recording)** yang dibangun dengan **Rust**, dirancang agar tetap enteng di RAM dan ramah untuk PC spek menengah ke bawah maupun PC gaming.
 
-*Project ini merupakan evolusi & rebranding resmi dengan identitas, logo, dan antarmuka baru dari rilisan JiwanDev sebelumnya — dengan **migrasi aman** sehingga login, scene, dan engine lama (`.userdata` & `.runtime`) tetap bisa dipakai kembali saat rilis perdana tersedia.*
+*Dibangun dengan antarmuka, logo, dan pengalaman baru yang dirancang ulang agar lebih modern dan nyaman dipakai — tetap menjaga kompatibilitas data sehingga login, scene, dan engine lama (`.userdata` & `.runtime`) bisa langsung dipakai kembali saat rilis perdana tersedia.*
 
 ---
 
@@ -49,7 +49,7 @@
 - **Source & Filter Lengkap:** Display/Window/Game Capture, Webcam, Media Source, Image, Scrolling Text, Browser Source, Background Blur, Chroma Key, Import OBS/Streamlabs, serta **Mirroring Android (`scrcpy` USB/Wi-Fi)**.
 
 ### 🚧 Sedang Dikerjakan di `v1.7.0`
-- [ ] **Rebrand penuh & Logo Original `AirWave Studio`** (`.exe`, installer, taskbar, title bar, shortcut, splash screen).
+- [ ] **Identitas & Logo Original `AirWave Studio`** (`.exe`, installer, taskbar, title bar, shortcut, splash screen).
 - [ ] **Tema Biru & UI Shell Baru** (header, dock, tombol & card `Controls`, status bar, dan installer — **Live Feed tetap nyaman seperti sebelumnya**).
 - [ ] **Double Streaming / Multistream (TikTok + YouTube)** lewat output RTMP/RTMPS kedua menggunakan Stream Key YouTube.
 - [ ] **Notifikasi Suara & Popup Verifikasi Puzzle TikTok** (ramah single-monitor; murni notifikasi tanpa bypass/auto-solve).
