@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/wans-studio/AirWave-Studio/releases/latest"><strong>Download v1.0.0</strong></a> ·
-  <a href="#-apa-yang-baru--diperbaiki-di-v100"><strong>Update v1.0.0</strong></a> ·
+  <a href="#-pembaruan-di-v100"><strong>Update v1.0.0</strong></a> ·
   <a href="#-seberapa-ringan-airwave-studio"><strong>Performa</strong></a> ·
   <a href="#-fitur-lengkap"><strong>Fitur Lengkap</strong></a> ·
   <a href="#-galeri-tampilan-aplikasi"><strong>Galeri UI</strong></a> ·
@@ -35,38 +35,18 @@
 
 > [!NOTE]
 > **Rilis Resmi `v1.0.0` (Windows x64 — 100% Gratis)**  
-> Versi **`v1.0.0`** membawa sejumlah **penambahan fitur baru** (Makeup Kamera LIVE, Suara Notifikasi Kustom & Bacakan Donasi, Mode Suara Asli SociaBuzz, dukungan 5 platform donasi) serta **perbaikan berbagai bug penting** berdasarkan laporan dan audit pengguna beta. Pengguna **`v1.0.0.beta`** dapat langsung memperbarui ke **`v1.0.0`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
+> Di versi **`v1.0.0`** ini telah dilakukan berbagai **perbaikan bug (*bug fixes*)**, **penyempurnaan fitur**, serta **peningkatan stabilitas dan performa** agar pengalaman live streaming semakin lancar, ringan, dan nyaman. Pengguna **`v1.0.0.beta`** dapat langsung memperbarui ke **`v1.0.0`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
 
 > [!CAUTION]
-> **Disclaimer:** **AirWave Studio** adalah perangkat lunak independen (*unofficial client*) yang disediakan apa adanya (*"as is"*). Tidak berafiliasi dengan TikTok / ByteDance Ltd., YouTube / Google LLC, Moonton, Garena, Roblox, Saweria, SociaBuzz, atau penerbit game/layanan mana pun. Segala risiko penggunaan akun dan siaran sepenuhnya menjadi tanggung jawab pengguna.
+> **Disclaimer:** **AirWave Studio** adalah perangkat lunak independen (*unofficial client*) yang disediakan apa adanya (*"as is"*). Tidak berafiliasi dengan TikTok / ByteDance Ltd., YouTube / Google LLC, Moonton, Garena, atau penerbit game/layanan mana pun. Segala risiko penggunaan akun dan siaran sepenuhnya menjadi tanggung jawab pengguna.
 
 ---
 
-## 🆕 Apa yang Baru & Diperbaiki di `v1.0.0`
+## 🆕 Pembaruan di `v1.0.0`
 
-### ✨ Penambahan Fitur Baru
-- **Makeup Kamera untuk LIVE:** Tambahan efek makeup di **Properti Sumber → Percantik → Makeup** dengan 3 preset siap pakai (**TikTok Natural**, **Soft Peach**, dan **Rose Matte**), kontrol terpisah (*Intensitas, Foundation, Filter, Kecerahan*), serta **Sesuaikan posisi** untuk menyelaraskan area bibir & pipi pada kamera Windows lokal.
-- **Suara Notifikasi Kustom & Bacakan Donasi (TTS):** Pilih audio sendiri (`WAV`, `MP3`, atau `OGG` hingga 5 MB) untuk Alert Donasi di **Pengaturan & URL**, lengkap dengan opsi **Bacakan donasi** memakai suara lokal Windows (mengutamakan Bahasa Indonesia).
-- **Mode Suara Asli SociaBuzz:** Opsi **Gunakan suara asli SociaBuzz** (aktif bawaan) sehingga efek suara dan pembacaan mengikuti widget asli SociaBuzz sambil tetap memakai 10 tema visual AirWave Studio.
-- **Dukungan 5 Layanan Donasi:** Pengaturan URL Alert Donasi kini mendukung **Saweria, SociaBuzz, Bagi Bagi, Tipzy, dan Tako**.
-
-### 🛠️ Perbaikan Bug & Peningkatan Stabilitas
-- **Tombol End Live Lebih Jelas:** Tombol **Pusat Siaran** otomatis berubah menjadi **End Live** saat siaran aktif — pada Live Ganda kamu bisa memilih menghentikan satu platform tanpa memutus platform lainnya.
-- **Audio HDMI untuk USB Capture Card:** Penautan audio HDMI kini berjalan otomatis saat menambahkan **Capture Card** maupun lewat opsi **Tambahkan audio USB / HDMI ke mixer** di **Kamera Windows** & **Properti Sumber**, lengkap dengan tombol **Pulihkan input mixer** dan penggunaan ulang kanal tanpa duplikasi saat scene disalin.
-- **Tangkapan Roblox Bebas Kedipan:** Tangkap Jendela & Tangkap Game kini otomatis memakai **Windows Graphics Capture (Modern)** untuk Roblox Player dengan stabilisasi frame sehingga tampilan tidak berkedip saat kamera bergerak cepat atau jendela digeser.
-- **Perbaikan Alert Donasi & Overlay Browser:**
-  - Sumber Browser kini konsisten menampilkan gambar overlay transparan bersamaan dengan suara.
-  - Perbaikan pembacaan format teks SociaBuzz (`IDR10,000 support dari Test` tidak lagi tertukar antara nama & pesan, dan tidak terpotong di 10 tema), deteksi tes berulang dengan isi identik, serta perbaikan suara alert bawaan.
-  - Kotak seleksi merah Browser & Chatbox tidak lagi melebar ke ukuran penuh 1920×1080 saat alert kosong (mempertahankan batas konten terakhir agar sumber di bawah area transparan tetap mudah diklik).
-- **Kanvas, Blur & Kamera:**
-  - Perbaikan kanvas potret kosong pada **Dual Output** & penyalinan sumber dari kanvas utama ke potret.
-  - Pemeriksaan sumber **TikTok SDK** (*Add a visible source*) kini mengikuti kanvas tujuan dengan arahan yang lebih jelas.
-  - **Blur pada Display Capture** kini tampil konsisten di pratinjau dan hasil rekaman.
-  - Perbaikan koneksi ulang kamera (**Hubungkan ulang kamera**) dan pengaturan resolusi.
-- **Respons Aplikasi & Kompatibilitas Windows:**
-  - Penyimpanan profil kini berjalan di latar belakang (*background*) dan menggabungkan perubahan beruntun untuk mencegah freeze saat mengedit scene.
-  - Dialog **Telusuri file/folder** memakai dialog Windows native di thread terpisah (lebih cepat, tidak tersembunyi di belakang mode *Always on Top*, dan mencegah pembukaan ganda).
-  - Pemuatan `Magnification.dll` dijadikan opsional sehingga aplikasi tetap bisa dijalankan pada sistem Windows yang tidak memiliki pustaka tersebut.
+- **Perbaikan Bug (*Bug Fixes*):** Sejumlah bug yang ditemukan pada versi beta telah diperbaiki untuk meningkatkan keandalan saat siaran, perekaman, dan pengelolaan adegan.
+- **Penyempurnaan Fitur:** Beberapa fitur utama dan interaksi studio telah disempurnakan agar lebih responsif, akurat, dan mudah digunakan.
+- **Stabilitas & Performa:** Optimasi kestabilan aplikasi untuk pemakaian sesi live jangka panjang di Windows 10/11 (x64).
 
 ---
 
@@ -102,9 +82,9 @@ Banyak streamer harus membuka 4–5 aplikasi terpisah sekaligus (aplikasi live, 
 ### 🎥 1. Kanvas Fleksibel & Pusat Siaran Live Ganda
 - **3 Mode Kanvas Instan:** **16:9 Lanskap**, **9:16 Vertikal**, dan **Dua Output (Dual Canvas 16:9 + 9:16)** sekaligus dalam satu adegan (*scene*).
 - **Mode Studio (Preview → Program):** Atur tata letak adegan di pratinjau terlebih dahulu sebelum klik **Cut** ke layar siaran.
-- **Pusat Siaran Live Ganda & End Live Cepat:** Siaran serentak ke **TikTok LIVE + YouTube LIVE** dengan kolom **Judul Siaran** dan **Kategori** yang terpisah untuk masing-masing platform, dukungan **Custom RTMP**, serta tombol **End Live** untuk menghentikan satu atau semua platform secara aman.
+- **Pusat Siaran Live Ganda:** Siaran serentak ke **TikTok LIVE + YouTube LIVE** dengan kolom **Judul Siaran** dan **Kategori** yang terpisah untuk masing-masing platform, ditambah dukungan **Custom RTMP**.
 - **Rekaman Lokal & Clip LIVE (Replay Buffer):** Rekam video lokal berbarengan dengan siaran atau simpan momen clutch secara instan.
-- **Filter Properti Visual & Makeup Kamera:** Atur **Koreksi Warna**, **Sudut Melengkung**, **Bingkai**, **Chroma Key (Green Screen)**, **Background Blur**, serta **Makeup Kamera LIVE** (*TikTok Natural, Soft Peach, Rose Matte*).
+- **Filter Properti Visual:** Atur **Koreksi Warna**, **Sudut Melengkung**, **Bingkai**, **Chroma Key (Green Screen)**, dan **Background Blur** langsung dari properti sumber.
 
 ### 💬 2. Multi-Chat Terpadu & 10 Tema Komentar
 - **Chat TikTok & YouTube dalam 1 Panel:** Pantau komentar, jumlah penonton, like, dan gift dari dua platform tanpa pindah jendela.
@@ -119,10 +99,10 @@ Semua alat interaksi penonton ada di panel **AirWave Deck** dengan kolom pencari
 - **Skor Win/Lose, Win Streak & Antrean Mabar:** Overlay khusus streamer *push rank* / *open mabar* dengan 10 variasi bentuk tema.
 - **Interaksi Game Langsung & Gift-to-Keystroke:** Hubungkan gift/follow penonton langsung ke aksi dalam game (**Minecraft, GTA, Roblox,** dll. — misal *Mawar → Spawn TNT/Creeper*, *Galaxy → Petir*) atau kirim tombol keyboard otomatis.
 - **Music Request & Lirik LIVE:** Penonton cukup ketik `!play <judul lagu>` di chat (mendukung folder lokal, pencarian YouTube `yt-dlp` tanpa iklan, serta integrasi pemutar eksternal seperti **Auvalys / Spotify**), lengkap dengan **10 tema kartu lagu** dan overlay lirik.
-- **Alert Donasi 5 Platform & Widget Interaktif:** Dukungan **Saweria, SociaBuzz (termasuk mode suara asli), Bagi Bagi, Tipzy, dan Tako** dengan suara notifikasi kustom (`WAV/MP3/OGG`) & TTS **Bacakan donasi**, ditambah **Subathon Timer**, **Target Like**, **Target Pengikut**, **Top 5 Pengirim Gift**, **Top 5 Like**, **Gift Combo**, **Floating Likes**, **TTS Baca Komentar (ID/EN)**, **Counter**, dan **Timer Challenge**.
+- **Alert Donasi & Widget Interaktif:** Dukungan alert donasi, **Subathon Timer**, **Target Like**, **Target Pengikut**, **Top 5 Pengirim Gift**, **Top 5 Like**, **Gift Combo**, **Floating Likes**, **TTS Baca Komentar (ID/EN)**, **Counter**, dan **Timer Challenge**.
 
-### 🎚️ 4. Mixer Audio Pro, Capture Card HDMI & Mirroring HP
-- **Mixer Audio 6 Trek:** Kontrol terpisah Desktop Audio, Mic/Aux, dan **Audio USB / HDMI Capture Card**, kurva fader halus, VU meter 60 FPS, **Peredam Bising (Noise Suppression)**, **Kompresor**, **Auto-Ducking Mic**, sinkronisasi jeda audio, dan **Soundboard**.
+### 🎚️ 4. Mixer Audio Pro & Mirroring HP
+- **Mixer Audio 6 Trek:** Kontrol terpisah Desktop Audio & Mic/Aux, kurva fader halus, VU meter 60 FPS, **Peredam Bising (Noise Suppression)**, **Kompresor**, **Auto-Ducking Mic**, sinkronisasi jeda audio, dan **Soundboard**.
 - **Mirroring Android & iPhone Terbundel:** Mirror layar **Android via USB/Wi-Fi (`scrcpy`)** dan **iPhone/iPad via AirPlay (`UxPlay`)** langsung sebagai sumber video di kanvas.
 
 ### 🔔 5. Keamanan Koneksi & Auto-Updater
