@@ -19,9 +19,9 @@ Jangan pernah mengunduh ulang dari tautan tidak dikenal, grup/media sosial pihak
 
 | Nama File | Ukuran | VirusTotal | SHA-256 |
 | :--- | :---: | :---: | :--- |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | `218.08 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6) | `a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6` |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | `30.51 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04) | `74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04` |
-| **`AirWave-Studio.exe`** *(isi paket)* | `40.94 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb) | `5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb` |
+| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | `218.10 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27) | `1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27` |
+| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | `30.53 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927) | `81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927` |
+| **`AirWave-Studio.exe`** *(isi paket)* | `41.00 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0) | `9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0` |
 | **`SHA256SUMS.txt`** | `311 B` | Tersedia di Release Assets | Cocokkan dengan 3 entri di atas |
 
 <details>
@@ -75,7 +75,7 @@ Jika **berbeda**, **hentikan pemasangan, hapus file tersebut, dan jangan dijalan
   1. Pastikan file berasal dari **[GitHub Releases resmi](https://github.com/wans-studio/AirWave-Studio/releases)**.
   2. Verifikasi **SHA-256** dengan **`SHA256SUMS.txt`**.
   3. Periksa ulang hash file secara mandiri di **VirusTotal**.
-  4. Gunakan paket **`Portable.zip`** (`30.51 MB`) jika ingin menjalankan tanpa installer.
+  4. Gunakan paket **`Portable.zip`** (`30.53 MB`) jika ingin menjalankan tanpa installer.
 
 ---
 

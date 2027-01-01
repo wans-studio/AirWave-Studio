@@ -59,9 +59,9 @@ Banyak streamer harus membuka 4–5 aplikasi terpisah sekaligus (aplikasi live, 
 | Aspek Efisiensi | Detail di AirWave Studio `v1.0.0` |
 | :--- | :--- |
 | **Arsitektur UI** | **Rust Native Windows (x64)** — startup cepat, responsif, tanpa overhead browser Electron di UI utama |
-| **Ukuran Paket Portable** | Hanya **`30.51 MB`** (`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
-| **Ukuran Binary Utama** | Hanya **`40.94 MB`** (`AirWave-Studio.exe`) |
-| **Ukuran Setup Installer** | **`218.08 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (FFmpeg, Android Mirroring `scrcpy/ADB`, & iOS AirPlay) |
+| **Ukuran Paket Portable** | Hanya **`30.53 MB`** (`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
+| **Ukuran Binary Utama** | Hanya **`41.00 MB`** (`AirWave-Studio.exe`) |
+| **Ukuran Setup Installer** | **`218.10 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (FFmpeg, Android Mirroring `scrcpy/ADB`, & iOS AirPlay) |
 | **Mode Eco (Hemat Resource)** | Terukur memangkas beban **CPU media hingga ~38.8%** dan lebih hemat RAM saat pratinjau dijeda |
 | **Beban Engine Media (Uji Lokal)** | Simulasi lokal 1 tujuan hanya ~**42.2 MiB RAM** (~**36.6 MiB** di Mode Eco), 2 tujuan ~**54.6 MiB RAM** dengan **0 frame drop** |
 | **Encoder GPU Otomatis** | **Auto-Preset GPU (Dual-GPU Safe)** untuk **NVIDIA (NVENC)**, **AMD (AMF)**, dan **Intel (QSV)** + **Benchmark Otomatis** sebelum live |
@@ -137,9 +137,9 @@ Selalu unduh **AirWave Studio `v1.0.0`** hanya dari halaman **[GitHub Releases r
 
 | Paket Rilis (`v1.0.0`) | Kegunaan | Ukuran | Cek VirusTotal | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel | `218.08 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6) | `a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6` |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `30.51 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04) | `74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04` |
-| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `40.94 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb) | `5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb` |
+| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel | `218.10 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27) | `1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27` |
+| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `30.53 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927) | `81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927` |
+| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `41.00 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0) | `9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0` |
 | **`SHA256SUMS.txt`** | Daftar hash resmi untuk verifikasi keaslian file | `311 B` | Tersedia di Release Assets | Cocokkan dengan 3 baris di atas |
 
 <details>
