@@ -1,6 +1,6 @@
 # Kebijakan Keamanan & Verifikasi — AirWave Studio
 
-Terima kasih sudah menggunakan **AirWave Studio — by JiwanDev**. Dokumen ini menjelaskan sumber unduhan resmi, hasil pemindaian keamanan **VirusTotal**, cara verifikasi checksum **`SHA256`**, serta prosedur pelaporan masalah keamanan.
+Terima kasih sudah menggunakan **AirWave Studio — by JiwanDev**. Dokumen ini menjelaskan sumber unduhan resmi, checksum **`SHA256`** rilis **`v1.0.0`**, cara verifikasi keaslian file di Windows, serta prosedur pelaporan masalah keamanan.
 
 ---
 
@@ -15,29 +15,25 @@ Jangan pernah mengunduh ulang dari tautan tidak dikenal, grup/media sosial pihak
 
 ---
 
-## 2. Checksum Resmi (`SHA256`) & Hasil VirusTotal — `v1.0.0.beta`
-
-Seluruh paket rilis **`v1.0.0.beta`** telah dipindai melalui **VirusTotal** dengan hasil **0 deteksi** sebelum dipublikasikan:
+## 2. Checksum Resmi (`SHA256`) — `v1.0.0`
 
 | Nama File | Ukuran | VirusTotal | SHA-256 |
 | :--- | :---: | :---: | :--- |
-| **`AirWave-Studio-v1.0.0.beta-Windows-x64-Setup.exe`** | `217.94 MB` | [**`0 / 68` Bersih**](https://www.virustotal.com/gui/file/6d7cab7686046a4786aa627468e8deef5eba440db5da61cf9556d5294ff1d3f9) | `6d7cab7686046a4786aa627468e8deef5eba440db5da61cf9556d5294ff1d3f9` |
-| **`AirWave-Studio-v1.0.0.beta-Windows-x64-Portable.zip`** | `30.37 MB` | [**`0 / 64` Bersih**](https://www.virustotal.com/gui/file/cbe03b70e160809e465259c4e9337bf99a136a64ed26e1ee6cf31a85228a2a6c) | `cbe03b70e160809e465259c4e9337bf99a136a64ed26e1ee6cf31a85228a2a6c` |
-| **`SHA256SUMS.txt`** | `321 B` | [**`0 / 60` Bersih**](https://www.virustotal.com/gui/file/28b88d6948a8703c03023bf3069df5fac8b43e8847ec404cf0f9771c9ed33969) | `28b88d6948a8703c03023bf3069df5fac8b43e8847ec404cf0f9771c9ed33969` |
-| **`AirWave-Studio.exe`** *(isi paket)* | `40.66 MB` | Verifikasi via `SHA256SUMS.txt` | `114f94634d25c60bc607c2aec6a205ceca0a2f89216a142b0a64838125b2ac2f` |
-
-### Bukti Tangkapan Layar VirusTotal
+| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | `218.08 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6) | `a17eca722e04adeacada196edff7921345a3a1dde89b04a97293f4e348fc2fd6` |
+| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | `30.51 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04) | `74d954badb86743101a982d5f80dcbab0328e4498d5797067675c63bde670c04` |
+| **`AirWave-Studio.exe`** *(isi paket)* | `40.94 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb) | `5d8848ae0f6629a54f0697caaab584db64963c462cbb05b22ba363b4590475bb` |
+| **`SHA256SUMS.txt`** | `311 B` | Tersedia di Release Assets | Cocokkan dengan 3 entri di atas |
 
 <details>
-<summary>Lihat bukti scan VirusTotal untuk Setup.exe (0/68), Portable.zip (0/64), dan SHA256SUMS.txt (0/60)</summary>
+<summary>Arsip tangkapan layar scan VirusTotal rilis sebelumnya (v1.0.0.beta: 0/68, 0/64, 0/60)</summary>
 
-#### `AirWave-Studio-v1.0.0.beta-Windows-x64-Setup.exe` (`0 / 68`)
+#### Setup Installer (`0 / 68`)
 ![VirusTotal Setup](./image/virustotal-setup.png)
 
-#### `AirWave-Studio-v1.0.0.beta-Windows-x64-Portable.zip` (`0 / 64`)
+#### Portable ZIP (`0 / 64`)
 ![VirusTotal Portable](./image/virustotal-portable.png)
 
-#### `SHA256SUMS.txt` (`0 / 60`)
+#### SHA256SUMS.txt (`0 / 60`)
 ![VirusTotal SHA256SUMS](./image/virustotal-sha256.png)
 
 </details>
@@ -50,10 +46,10 @@ Setelah mengunduh paket rilis beserta `SHA256SUMS.txt`, buka **PowerShell** di f
 
 ```powershell
 # Untuk paket Setup Installer:
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AirWave-Studio-v1.0.0.beta-Windows-x64-Setup.exe"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AirWave-Studio-v1.0.0-Windows-x64-Setup.exe"
 
 # Untuk paket Portable ZIP:
-Get-FileHash -Algorithm SHA256 -LiteralPath ".\AirWave-Studio-v1.0.0.beta-Windows-x64-Portable.zip"
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\AirWave-Studio-v1.0.0-Windows-x64-Portable.zip"
 
 # Untuk binary utama setelah diekstrak/dipasang:
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\AirWave-Studio.exe"
@@ -79,7 +75,7 @@ Jika **berbeda**, **hentikan pemasangan, hapus file tersebut, dan jangan dijalan
   1. Pastikan file berasal dari **[GitHub Releases resmi](https://github.com/wans-studio/AirWave-Studio/releases)**.
   2. Verifikasi **SHA-256** dengan **`SHA256SUMS.txt`**.
   3. Periksa ulang hash file secara mandiri di **VirusTotal**.
-  4. Gunakan paket **`Portable.zip`** (`30.37 MB`) jika ingin menjalankan tanpa installer.
+  4. Gunakan paket **`Portable.zip`** (`30.51 MB`) jika ingin menjalankan tanpa installer.
 
 ---
 
@@ -97,4 +93,4 @@ Jika kamu menemukan celah keamanan, file distribusi yang mencurigakan, atau bug 
 - **Discord Resmi:** https://discord.gg/hgDBqEQkfa *(hubungi langsung **JiwanDev** untuk laporan keamanan sensitif — hindari memublikasikan detail eksploitasi di kanal umum)*.
 - **GitHub Issues (Bug non-sensitif):** https://github.com/wans-studio/AirWave-Studio/issues
 
-Sertakan versi aplikasi (misalnya `v1.0.0.beta`), versi Windows, langkah reproduksi, dan tangkapan layar yang sudah disensor dari informasi pribadi.
+Sertakan versi aplikasi (misalnya `v1.0.0`), versi Windows, langkah reproduksi, dan tangkapan layar yang sudah disensor dari informasi pribadi.
