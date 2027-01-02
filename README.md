@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versi-v1.0.0-2563EB?style=for-the-badge" alt="Versi v1.0.0" />
+  <img src="https://img.shields.io/badge/Versi-v1.0.1-2563EB?style=for-the-badge" alt="Versi v1.0.1" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A?style=for-the-badge&logo=windows" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Engine-Rust%20Native-EA580C?style=for-the-badge&logo=rust" alt="Rust Native" />
   <img src="https://img.shields.io/badge/SHA256-Verified-16A34A?style=for-the-badge&logo=virustotal" alt="SHA256 Verified" />
@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wans-studio/AirWave-Studio/releases/latest"><strong>Download v1.0.0</strong></a> ·
-  <a href="#-pembaruan-di-v100"><strong>Update v1.0.0</strong></a> ·
+  <a href="https://github.com/wans-studio/AirWave-Studio/releases/latest"><strong>Download v1.0.1</strong></a> ·
+  <a href="#-pembaruan-di-v101"><strong>Update v1.0.1</strong></a> ·
   <a href="#-seberapa-ringan-airwave-studio"><strong>Performa</strong></a> ·
   <a href="#-fitur-lengkap"><strong>Fitur Lengkap</strong></a> ·
   <a href="#-galeri-tampilan-aplikasi"><strong>Galeri UI</strong></a> ·
@@ -34,19 +34,38 @@
 ---
 
 > [!NOTE]
-> **Rilis Resmi `v1.0.0` (Windows x64 — 100% Gratis)**  
-> Di versi **`v1.0.0`** ini telah dilakukan berbagai **perbaikan bug (*bug fixes*)**, **penyempurnaan fitur**, serta **peningkatan stabilitas dan performa** agar pengalaman live streaming semakin lancar, ringan, dan nyaman. Pengguna **`v1.0.0.beta`** dapat langsung memperbarui ke **`v1.0.0`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
+> **Rilis Resmi `v1.0.1` (Windows x64 — 100% Gratis)**  
+> Di versi **`v1.0.1`** ini hadir berbagai **fitur baru** (Stream Relay tanpa re-encode, Pintasan Keyboard lokal/global yang bisa diatur, Rotasi/Cermin/Blur Latar Kamera, Deskripsi LIVE otomatis, serta komponen **`yt-dlp`** yang langsung terpasang di Setup `.exe`) dan **perbaikan bug besar** (hilangkan kedipan border kuning WGC, suara POV streamer + kontrol volume/mute langsung aktif di Properti, Mixer Audio lebih bersih & seragam, serta stabilitas pratinjau 60 FPS). Pengguna **`v1.0.0`** dapat langsung memperbarui ke **`v1.0.1`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
 
 > [!CAUTION]
 > **Disclaimer:** **AirWave Studio** adalah perangkat lunak independen (*unofficial client*) yang disediakan apa adanya (*"as is"*). Tidak berafiliasi dengan TikTok / ByteDance Ltd., YouTube / Google LLC, Moonton, Garena, atau penerbit game/layanan mana pun. Segala risiko penggunaan akun dan siaran sepenuhnya menjadi tanggung jawab pengguna.
 
 ---
 
-## 🆕 Pembaruan di `v1.0.0`
+## 🆕 Pembaruan di `v1.0.1`
 
-- **Perbaikan Bug (*Bug Fixes*):** Sejumlah bug yang ditemukan pada versi beta telah diperbaiki untuk meningkatkan keandalan saat siaran, perekaman, dan pengelolaan adegan.
-- **Penyempurnaan Fitur:** Beberapa fitur utama dan interaksi studio telah disempurnakan agar lebih responsif, akurat, dan mudah digunakan.
-- **Stabilitas & Performa:** Optimasi kestabilan aplikasi untuk pemakaian sesi live jangka panjang di Windows 10/11 (x64).
+### ✨ Fitur Terbaru
+- **Komponen Music Request (`yt-dlp`) Terpasang Langsung di Setup `.exe`:** Installer Windows kini langsung menyertakan `yt-dlp` terverifikasi SHA-256 (`tools/yt-dlp/yt-dlp.exe`), sehingga fitur `!play` langsung siap pakai tanpa perlu mengunduh komponen tambahan di dalam aplikasi.
+- **Stream Relay 1 Sumber → 1 Tujuan (Tanpa Re-Encode):** Terima stream RTMP lokal (mis. dari OBS di PC yang sama atau PC ke-2 di LAN) dan teruskan langsung (`-c:v copy -c:a copy`) tanpa beban re-encode CPU/GPU di **Pengaturan → Siaran**.
+- **Pintasan Keyboard Lokal & Global yang Dapat Disesuaikan:** Dikelompokkan dalam 6 kategori di **Pengaturan → Pintasan**, dilengkapi aksi **Jeda/Lanjutkan LIVE**, **Pindah Adegan 1–9**, **Adegan Sebelumnya/Berikutnya**, deteksi bentrok eksplisit, anti-pemicu ganda saat tombol ditahan, dan pemisahan lencana **Global vs Lokal** agar aman saat bermain game.
+- **Deskripsi LIVE Otomatis di Pusat Siaran:** Tambah deskripsi / pesan pengantar siaran (maks. 240 karakter) yang otomatis terkirim sekali di awal komentar saat TikTok LIVE terhubung.
+- **Rotasi, Cermin & Blur Latar Kamera:** Mendukung rotasi kamera **0° / 90° / 180° / 270°**, balik horizontal/vertikal independen, serta kalibrasi **Blur Latar** lokal.
+- **Atur Posisi Sumber & Perataan Teks:** Menu klik kanan **Posisi** (*Kiri, Tengah, Kanan, Atas, Tengah Y, Bawah, Tengahkan di kanvas*, dan geser presisi **1 px**) kini dibuka hanya saat diklik (tidak lagi muncul otomatis saat *hover*), plus perataan & warna teks langsung di tab **Isi**.
+- **Pemisahan Gift, Komentar & Aktivitas LIVE:** Panel LIVE kini memisahkan kartu **Gift** di atas komentar dan lipatan aktivitas (**Bergabung, Follow, Like, Lainnya**) dengan filter platform **Semua / TikTok / YouTube**.
+- **Simpan Sumber Sekarang & Cadangan Terenkripsi:** Menu **Berkas → Simpan sumber sekarang** beserta cadangan otomatis `.userdata/last-sources.awrec`, plus penyimpanan pengaturan lokal bersama saat berganti akun TikTok.
+- **Penghitung Manual Valorant & Perbandingan Filter Mikrofon:** Tambahan preset skor **Valorant** di Win/Lose & Win Streak, mode bandingkan **Dengan Filter vs Tanpa Filter** + **Atur Ulang Filter** pada mikrofon, serta pemilih **Keluaran Monitor** & dukungan multi-kanal **Audio Aplikasi**.
+- **Layar Selamat Datang (Welcome) Diperbarui:** Dilengkapi pemilih **Tema Tampilan** (*Gelap / Terang / Sistem*), lencana fitur utama, serta kartu **Dukung Developer** & tautan langsung ke situs resmi aplikasi.
+
+### 🐛 Perbaikan Bug (*Bug Fixes*)
+- **Hilangkan Kedipan Border Kuning Windows (WGC):** Menutup seluruh pemicu kedipan border kuning pada **Tangkap Layar**, **Tangkap Game**, dan **Tangkap Jendela** (termasuk saat menekan **`Win + Shift + S`** atau saat jendela diam).
+- **Suara POV Streamer & Kontrol Volume/Mute Properti Kini Berfungsi Langsung:** Sumber Media (`Siaran + PC`), Soundboard, dan DAW kini terdengar di speaker streamer tanpa gema meskipun Audio Desktop aktif, dan pengaturan Volume, Bisukan, serta Monitor Suara di Properti Sumber Media & Browser langsung berlaku *real-time*.
+- **Mixer Audio Bersih Otomatis & Menu Titik Tiga (`⋮`) Seragam:** Sumber/fitur yang dihapus atau dimatikan (termasuk `App Audio` terkait, `Music Request`, dan `Suara Alert Box`) otomatis hilang dari Mixer; seluruh kartu Mixer kini memiliki menu `⋮` lengkap yang seragam (*Kunci Volume, Atur ke 100%, Tampilkan Semua, Sembunyikan, Monitor Suara, Tata Letak Vertikal, Properti, Pengaturan Audio Lanjutan, Hapus*).
+- **Audio Overlay Browser & Penguatan Mixer >100%:** Audio Browser kini masuk ke siaran SDK walau Audio Desktop mati (tanpa dobel saat Audio Desktop aktif), dan kurva penggeser horizontal/vertikal seragam hingga **800% (+18 dB)** untuk mikrofon, desktop, aplikasi, media, browser, dan soundboard.
+- **Stabilitas Pratinjau, Sinkronisasi & UI:**
+  - Pratinjau penuh kini mampu mengikuti **30 / 50 / 60 FPS** saat LIVE/rekam dan memperbaiki kedipan saat menambah tangkapan Roblox serta hilangnya logo/QR saat menambah banyak sumber di lanskap.
+  - Sumber tidak lagi bergeser saat resolusi kanvas diubah (termasuk 240p/480p), dan daftar sumber pada **Dua Output** selalu mengingat kanvas terakhir yang diedit.
+  - Pencocokan otomatis audio USB **Ezcap**, mencegah pengaturan mikrofon tertimpa saat persiapan LIVE, memperbaiki mode **Monitor saja** kanal aplikasi di Audio Windows, dan memperbaiki bunyi pop-up Studio yang sebelumnya berulang tiap 5 detik.
+  - Perbaikan animasi & tes notifikasi donasi **SociaBuzz**, posisi toolbar saat pratinjau disembunyikan (ikon mata dipindah ke kanan Snapshot), tombol **Reset Win/Lose** di Deck, serta tambahan efek *hover* & kursor tangan di seluruh tombol **Telusuri** pada dialog sumber.
 
 ---
 
@@ -56,12 +75,12 @@ Banyak streamer harus membuka 4–5 aplikasi terpisah sekaligus (aplikasi live, 
 
 **AirWave Studio** menggabungkan semuanya ke dalam **satu aplikasi Rust native** — tanpa shell berat berbasis Electron/Chromium di antarmuka utama — sehingga tetap enteng dipakai di laptop/PC spek menengah ke bawah maupun PC gaming.
 
-| Aspek Efisiensi | Detail di AirWave Studio `v1.0.0` |
+| Aspek Efisiensi | Detail di AirWave Studio `v1.0.1` |
 | :--- | :--- |
 | **Arsitektur UI** | **Rust Native Windows (x64)** — startup cepat, responsif, tanpa overhead browser Electron di UI utama |
-| **Ukuran Paket Portable** | Hanya **`30.53 MB`** (`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
-| **Ukuran Binary Utama** | Hanya **`41.00 MB`** (`AirWave-Studio.exe`) |
-| **Ukuran Setup Installer** | **`218.10 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (FFmpeg, Android Mirroring `scrcpy/ADB`, & iOS AirPlay) |
+| **Ukuran Paket Portable** | Hanya **`30.70 MB`** (`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
+| **Ukuran Binary Utama** | Hanya **`41.65 MB`** (`AirWave-Studio.exe`) |
+| **Ukuran Setup Installer** | **`306.76 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (**FFmpeg, Music Request `yt-dlp`, Android Mirroring `scrcpy/ADB`, & iOS AirPlay**) |
 | **Mode Eco (Hemat Resource)** | Terukur memangkas beban **CPU media hingga ~38.8%** dan lebih hemat RAM saat pratinjau dijeda |
 | **Beban Engine Media (Uji Lokal)** | Simulasi lokal 1 tujuan hanya ~**42.2 MiB RAM** (~**36.6 MiB** di Mode Eco), 2 tujuan ~**54.6 MiB RAM** dengan **0 frame drop** |
 | **Encoder GPU Otomatis** | **Auto-Preset GPU (Dual-GPU Safe)** untuk **NVIDIA (NVENC)**, **AMD (AMF)**, dan **Intel (QSV)** + **Benchmark Otomatis** sebelum live |
@@ -133,19 +152,19 @@ Semua alat interaksi penonton ada di panel **AirWave Deck** dengan kolom pencari
 
 ## 📦 Unduhan & Checksum (`SHA256`) Resmi
 
-Selalu unduh **AirWave Studio `v1.0.0`** hanya dari halaman **[GitHub Releases resmi](https://github.com/wans-studio/AirWave-Studio/releases/latest)** dan cocokkan hash `SHA-256` berikut sebelum dijalankan:
+Selalu unduh **AirWave Studio `v1.0.1`** hanya dari halaman **[GitHub Releases resmi](https://github.com/wans-studio/AirWave-Studio/releases/latest)** dan cocokkan hash `SHA-256` berikut sebelum dijalankan:
 
-| Paket Rilis (`v1.0.0`) | Kegunaan | Ukuran | Cek VirusTotal | SHA-256 |
+| Paket Rilis (`v1.0.1`) | Kegunaan | Ukuran | Cek VirusTotal | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel | `218.10 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27) | `1c81c2769694416359555cd817b1f6ce4dcb4d26e6d8474869e2d72b9ac3de27` |
-| **`AirWave-Studio-v1.0.0-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `30.53 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927) | `81b17f0b57e0dde6d5e668d01011efd8ea2f4f206e2708eb6e4dd2eab5ef6927` |
-| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `41.00 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0) | `9e504c1ea65bb10ddd9309f47207fee889b2f4f467e5d0894ff5c61ae66a1ae0` |
+| **`AirWave-Studio-v1.0.1-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel (FFmpeg, `yt-dlp`, Android & iOS Mirroring) | `306.76 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/6dc19f006ab0f0dacc7b303d1f56acde1cfd0ee3233be8747c300c8243bc1cff) | `6dc19f006ab0f0dacc7b303d1f56acde1cfd0ee3233be8747c300c8243bc1cff` |
+| **`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `30.70 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/21e4be306cf554342c550cfb51a28890a9fbc81bec212b253ed7516bc115fbd6) | `21e4be306cf554342c550cfb51a28890a9fbc81bec212b253ed7516bc115fbd6` |
+| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `41.65 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/b9249ff99fd1520a05c2970d5b56f55802cd266e518d1ea3b454f699252f4641) | `b9249ff99fd1520a05c2970d5b56f55802cd266e518d1ea3b454f699252f4641` |
 | **`SHA256SUMS.txt`** | Daftar hash resmi untuk verifikasi keaslian file | `311 B` | Tersedia di Release Assets | Cocokkan dengan 3 baris di atas |
 
 <details>
 <summary><strong>🔍 Arsip Tangkapan Layar Hasil Scan VirusTotal Rilis Sebelumnya (0 Deteksi)</strong></summary>
 <br />
-<p><em>Arsip pemindaian VirusTotal dari rilis perdana v1.0.0.beta (0/68 Setup, 0/64 Portable, 0/60 SHA256SUMS). Untuk v1.0.0, klik tautan <strong>Cek di VirusTotal</strong> pada tabel di atas atau unggah langsung file resmi untuk verifikasi mandiri.</em></p>
+<p><em>Arsip pemindaian VirusTotal dari rilis perdana v1.0.0.beta (0/68 Setup, 0/64 Portable, 0/60 SHA256SUMS). Untuk v1.0.1, klik tautan <strong>Cek di VirusTotal</strong> pada tabel di atas atau unggah langsung file resmi untuk verifikasi mandiri.</em></p>
 <img src="./image/virustotal-setup.png" alt="Arsip VirusTotal Setup 0/68 Clean" width="100%" />
 <br /><br />
 <img src="./image/virustotal-portable.png" alt="Arsip VirusTotal Portable 0/64 Clean" width="100%" />
@@ -161,11 +180,11 @@ Selalu unduh **AirWave Studio `v1.0.0`** hanya dari halaman **[GitHub Releases r
 
 1. Buka halaman resmi **[GitHub Releases AirWave Studio](https://github.com/wans-studio/AirWave-Studio/releases/latest)**.
 2. Pilih paket yang sesuai:
-   - **Installer (`Setup.exe`):** Jalankan installer, centang komponen yang dibutuhkan (FFmpeg, Android Mirroring, iOS Mirroring), lalu klik pasang.
+   - **Installer (`Setup.exe`):** Jalankan installer, centang komponen yang dibutuhkan (FFmpeg, Music Request `yt-dlp`, Android Mirroring, iOS Mirroring), lalu klik pasang.
    - **Portable (`Portable.zip`):** Ekstrak ke folder pilihan (misalnya `D:\AirWave-Studio\`), lalu jalankan `AirWave-Studio.exe`.
 3. *(Disarankan)* Cocokkan hash file yang kamu unduh dengan `SHA256SUMS.txt` menggunakan PowerShell:
    ```powershell
-   Get-FileHash ".\AirWave-Studio-v1.0.0-Windows-x64-Setup.exe" -Algorithm SHA256
+   Get-FileHash ".\AirWave-Studio-v1.0.1-Windows-x64-Setup.exe" -Algorithm SHA256
    ```
 4. Buka **AirWave Studio**, atur sumber/overlay kamu, jalankan **Benchmark Otomatis** di **Pengaturan**, dan langsung mulai siaran!
 
@@ -174,6 +193,6 @@ Selalu unduh **AirWave Studio `v1.0.0`** hanya dari halaman **[GitHub Releases r
 ## 🌐 Komunitas & Tautan Resmi
 
 - **GitHub Releases (Unduhan Resmi):** https://github.com/wans-studio/AirWave-Studio/releases
+- **Web Resmi AirWave Studio:** https://www.jiwandev.my.id/apps/airwave-studio
 - **Discord Komunitas (Laporan Bug, Saran & Diskusi):** https://discord.gg/hgDBqEQkfa
-- **Website Resmi:** https://jiwandev.my.id
-- **Dukung Developer (SociaBuzz):** https://sociabuzz.com/jiwanff/tribe
+- **Dukung Saya (Upgrade Laptop Developer):** https://sociabuzz.com/jiwanff/tribe
