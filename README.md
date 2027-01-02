@@ -35,7 +35,7 @@
 
 > [!NOTE]
 > **Rilis Resmi `v1.0.1` (Windows x64 — 100% Gratis)**  
-> Di versi **`v1.0.1`** ini hadir berbagai **fitur baru** (Stream Relay tanpa re-encode, Pintasan Keyboard lokal/global yang bisa diatur, Rotasi/Cermin/Blur Latar Kamera, Deskripsi LIVE otomatis, serta komponen **`yt-dlp`** yang langsung terpasang di Setup `.exe`) dan **perbaikan bug besar** (hilangkan kedipan border kuning WGC, suara POV streamer + kontrol volume/mute langsung aktif di Properti, Mixer Audio lebih bersih & seragam, serta stabilitas pratinjau 60 FPS). Pengguna **`v1.0.0`** dapat langsung memperbarui ke **`v1.0.1`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
+> Di versi **`v1.0.1`** ini hadir berbagai **fitur baru** (Stream Relay tanpa re-encode, **Rank Valorant lengkap dengan 25 emblem resmi + OCR**, Pintasan Keyboard lokal/global yang bisa diatur, Rotasi/Cermin/Blur Latar Kamera, Deskripsi LIVE otomatis, serta komponen **`yt-dlp`** yang langsung terpasang di Setup `.exe`) dan **perbaikan bug besar** (hilangkan kedipan border kuning WGC, suara POV streamer + kontrol volume/mute langsung aktif di Properti, Mixer Audio lebih bersih & seragam, indikator bar atas lebih halus & tenang, serta stabilitas pratinjau 60 FPS). Pengguna **`v1.0.0`** dapat langsung memperbarui ke **`v1.0.1`** lewat menu **Pengaturan → Pembaruan** di dalam aplikasi.
 
 > [!CAUTION]
 > **Disclaimer:** **AirWave Studio** adalah perangkat lunak independen (*unofficial client*) yang disediakan apa adanya (*"as is"*). Tidak berafiliasi dengan TikTok / ByteDance Ltd., YouTube / Google LLC, Moonton, Garena, atau penerbit game/layanan mana pun. Segala risiko penggunaan akun dan siaran sepenuhnya menjadi tanggung jawab pengguna.
@@ -53,6 +53,7 @@
 - **Atur Posisi Sumber & Perataan Teks:** Menu klik kanan **Posisi** (*Kiri, Tengah, Kanan, Atas, Tengah Y, Bawah, Tengahkan di kanvas*, dan geser presisi **1 px**) kini dibuka hanya saat diklik (tidak lagi muncul otomatis saat *hover*), plus perataan & warna teks langsung di tab **Isi**.
 - **Pemisahan Gift, Komentar & Aktivitas LIVE:** Panel LIVE kini memisahkan kartu **Gift** di atas komentar dan lipatan aktivitas (**Bergabung, Follow, Like, Lainnya**) dengan filter platform **Semua / TikTok / YouTube**.
 - **Simpan Sumber Sekarang & Cadangan Terenkripsi:** Menu **Berkas → Simpan sumber sekarang** beserta cadangan otomatis `.userdata/last-sources.awrec`, plus penyimpanan pengaturan lokal bersama saat berganti akun TikTok.
+- **Rank Valorant Lengkap di AirWave Deck (25 Emblem Resmi + OCR):** Pelacak peringkat Valorant baru sejajar dengan MLBB/FF/PUBG, lengkap dengan **25 logo emblem resmi** (`Iron 1` s/d `Radiant`), sistem **RR** (auto naik/turun divisi tiap 100 RR hingga Ascendant 3, bebas hingga 9999 RR untuk Immortal & Radiant), kontrol cepat RR & Win/Lose terpisah, **Auto-Rank OCR lokal**, serta 10 tema kartu overlay 16:9 & 9:16.
 - **Penghitung Manual Valorant & Perbandingan Filter Mikrofon:** Tambahan preset skor **Valorant** di Win/Lose & Win Streak, mode bandingkan **Dengan Filter vs Tanpa Filter** + **Atur Ulang Filter** pada mikrofon, serta pemilih **Keluaran Monitor** & dukungan multi-kanal **Audio Aplikasi**.
 - **Layar Selamat Datang (Welcome) Diperbarui:** Dilengkapi pemilih **Tema Tampilan** (*Gelap / Terang / Sistem*), lencana fitur utama, serta kartu **Dukung Developer** & tautan langsung ke situs resmi aplikasi.
 
@@ -65,6 +66,7 @@
   - Pratinjau penuh kini mampu mengikuti **30 / 50 / 60 FPS** saat LIVE/rekam dan memperbaiki kedipan saat menambah tangkapan Roblox serta hilangnya logo/QR saat menambah banyak sumber di lanskap.
   - Sumber tidak lagi bergeser saat resolusi kanvas diubah (termasuk 240p/480p), dan daftar sumber pada **Dua Output** selalu mengingat kanvas terakhir yang diedit.
   - Pencocokan otomatis audio USB **Ezcap**, mencegah pengaturan mikrofon tertimpa saat persiapan LIVE, memperbaiki mode **Monitor saja** kanal aplikasi di Audio Windows, dan memperbaiki bunyi pop-up Studio yang sebelumnya berulang tiap 5 detik.
+  - **Animasi Indikator Bar Atas Lebih Tenang & Halus:** Angka **CPU, GPU, RAM, FPS, bitrate, dan kecepatan jaringan (`↓`/`↑`)** di bar atas kini memakai pemulusan *EMA* interval 2 detik dan transisi angka meluncur pelan agar tidak meloncat-loncat terlalu cepat.
   - Perbaikan animasi & tes notifikasi donasi **SociaBuzz**, posisi toolbar saat pratinjau disembunyikan (ikon mata dipindah ke kanan Snapshot), tombol **Reset Win/Lose** di Deck, serta tambahan efek *hover* & kursor tangan di seluruh tombol **Telusuri** pada dialog sumber.
 
 ---
@@ -78,9 +80,9 @@ Banyak streamer harus membuka 4–5 aplikasi terpisah sekaligus (aplikasi live, 
 | Aspek Efisiensi | Detail di AirWave Studio `v1.0.1` |
 | :--- | :--- |
 | **Arsitektur UI** | **Rust Native Windows (x64)** — startup cepat, responsif, tanpa overhead browser Electron di UI utama |
-| **Ukuran Paket Portable** | Hanya **`30.70 MB`** (`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
-| **Ukuran Binary Utama** | Hanya **`41.65 MB`** (`AirWave-Studio.exe`) |
-| **Ukuran Setup Installer** | **`306.76 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (**FFmpeg, Music Request `yt-dlp`, Android Mirroring `scrcpy/ADB`, & iOS AirPlay**) |
+| **Ukuran Paket Portable** | Hanya **`31.33 MB`** (`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`) — ekstrak langsung jalan |
+| **Ukuran Binary Utama** | Hanya **`42.31 MB`** (`AirWave-Studio.exe`) |
+| **Ukuran Setup Installer** | **`307.40 MB`** — **All-in-One offline-ready**, sudah terbundel komponen pendukung (**FFmpeg, Music Request `yt-dlp`, Android Mirroring `scrcpy/ADB`, & iOS AirPlay**) |
 | **Mode Eco (Hemat Resource)** | Terukur memangkas beban **CPU media hingga ~38.8%** dan lebih hemat RAM saat pratinjau dijeda |
 | **Beban Engine Media (Uji Lokal)** | Simulasi lokal 1 tujuan hanya ~**42.2 MiB RAM** (~**36.6 MiB** di Mode Eco), 2 tujuan ~**54.6 MiB RAM** dengan **0 frame drop** |
 | **Encoder GPU Otomatis** | **Auto-Preset GPU (Dual-GPU Safe)** untuk **NVIDIA (NVENC)**, **AMD (AMF)**, dan **Intel (QSV)** + **Benchmark Otomatis** sebelum live |
@@ -114,7 +116,7 @@ Banyak streamer harus membuka 4–5 aplikasi terpisah sekaligus (aplikasi live, 
 ### 🎛️ 3. AirWave Deck — Pusat Overlay & Interaksi Streamer
 Semua alat interaksi penonton ada di panel **AirWave Deck** dengan kolom pencarian cepat dan jendela pop-up mandiri per fitur:
 - **Avatar Reaktif (PNGTuber):** 20+ karakter bawaan (**10 Anime & Kartun** seperti Naruto, Sakura, Sasuke, Kakashi, Nobita, Doraemon, Luffy, Tanjiro, Gojo, Pikachu + **10 Klasik AirWave**), plus upload gambar sendiri — bereaksi otomatis saat **Bicara, Teriak, dan Tidur** mengikuti mikrofon!
-- **Auto Rank MLBB, Free Fire & PUBG (OCR Lokal):** Deteksi otomatis perubahan **Rank, Bintang, Win/Lose, dan Win Streak** langsung dari area layar game lengkap dengan **logo rank asli** dan **10 tema overlay** per game.
+- **Auto Rank MLBB, Free Fire, PUBG & Valorant (OCR Lokal):** Deteksi otomatis perubahan **Rank, Bintang/RP/RR, Win/Lose, dan Win Streak** langsung dari area layar game lengkap dengan **logo rank asli** dan **10 tema overlay** per game.
 - **Skor Win/Lose, Win Streak & Antrean Mabar:** Overlay khusus streamer *push rank* / *open mabar* dengan 10 variasi bentuk tema.
 - **Interaksi Game Langsung & Gift-to-Keystroke:** Hubungkan gift/follow penonton langsung ke aksi dalam game (**Minecraft, GTA, Roblox,** dll. — misal *Mawar → Spawn TNT/Creeper*, *Galaxy → Petir*) atau kirim tombol keyboard otomatis.
 - **Music Request & Lirik LIVE:** Penonton cukup ketik `!play <judul lagu>` di chat (mendukung folder lokal, pencarian YouTube `yt-dlp` tanpa iklan, serta integrasi pemutar eksternal seperti **Auvalys / Spotify**), lengkap dengan **10 tema kartu lagu** dan overlay lirik.
@@ -156,9 +158,9 @@ Selalu unduh **AirWave Studio `v1.0.1`** hanya dari halaman **[GitHub Releases r
 
 | Paket Rilis (`v1.0.1`) | Kegunaan | Ukuran | Cek VirusTotal | SHA-256 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`AirWave-Studio-v1.0.1-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel (FFmpeg, `yt-dlp`, Android & iOS Mirroring) | `306.76 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/6dc19f006ab0f0dacc7b303d1f56acde1cfd0ee3233be8747c300c8243bc1cff) | `6dc19f006ab0f0dacc7b303d1f56acde1cfd0ee3233be8747c300c8243bc1cff` |
-| **`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `30.70 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/21e4be306cf554342c550cfb51a28890a9fbc81bec212b253ed7516bc115fbd6) | `21e4be306cf554342c550cfb51a28890a9fbc81bec212b253ed7516bc115fbd6` |
-| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `41.65 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/b9249ff99fd1520a05c2970d5b56f55802cd266e518d1ea3b454f699252f4641) | `b9249ff99fd1520a05c2970d5b56f55802cd266e518d1ea3b454f699252f4641` |
+| **`AirWave-Studio-v1.0.1-Windows-x64-Setup.exe`** | *(Rekomendasi)* Installer lengkap all-in-one + shortcut & komponen terbundel (FFmpeg, `yt-dlp`, Android & iOS Mirroring) | `307.40 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/996bef4013a2fefa6cd3d19de15e0fc877d6b76ffa3ad7a2d1680d7244f92706) | `996bef4013a2fefa6cd3d19de15e0fc877d6b76ffa3ad7a2d1680d7244f92706` |
+| **`AirWave-Studio-v1.0.1-Windows-x64-Portable.zip`** | Versi ultra-ringan, ekstrak langsung jalankan tanpa instalasi | `31.33 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/2a4f523131ec25b3989efeb86219ef2d8f6ef57b4e387d78ae626a48afd39a8d) | `2a4f523131ec25b3989efeb86219ef2d8f6ef57b4e387d78ae626a48afd39a8d` |
+| **`AirWave-Studio.exe`** *(di dalam paket)* | Binary utama aplikasi | `42.31 MB` | [Cek di VirusTotal](https://www.virustotal.com/gui/file/3ce70e7919b7cff1d1e34c070c4e143e4f820002f75c2f11478d61d9fdf4d4dc) | `3ce70e7919b7cff1d1e34c070c4e143e4f820002f75c2f11478d61d9fdf4d4dc` |
 | **`SHA256SUMS.txt`** | Daftar hash resmi untuk verifikasi keaslian file | `311 B` | Tersedia di Release Assets | Cocokkan dengan 3 baris di atas |
 
 <details>
